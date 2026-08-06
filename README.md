@@ -1,4 +1,4 @@
-# React Tetris
+# React Tetriss
 
 > Fully responsive tetris game built with ReactJS
 
